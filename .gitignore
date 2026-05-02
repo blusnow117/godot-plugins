@@ -1,17 +1,55 @@
-# Godot 4+ specific ignores
+# Godot 4.x specific ignores
 .godot/
-.nomedia
-
-# Godot-specific ignores
 .import/
-export.cfg
-export_credentials.cfg
+
+# Godot 3.x specific ignores (if needed)
+.import/
+*.import
+
+# Godot engine binaries
+godot/
+godot.exe
+godot4/
+Godot_v4*
+
+# Build outputs
+*.apk
+*.aab
+*.xcodeproj/
+*.ios/
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
 *.tmp
+*.temp
+*.bak
+*.log
 
-# Imported translations (automatically generated from CSV files)
-*.translation
+# Archives (keep dist ZIPs though)
+# *.zip
 
-# Mono-specific ignores
-.mono/
-data_*/
-mono_crash.*.json
+# User specific plugin settings
+user://*
